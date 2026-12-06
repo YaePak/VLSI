@@ -1,0 +1,141 @@
+
+Cadence (R) Virtuoso (R) Spectre (R) Circuit Simulator
+Version 12.1.0.347.isr3 32bit -- 10 Jan 2013
+Copyright (C) 1989-2012 Cadence Design Systems, Inc. All rights reserved
+        worldwide. Cadence, Virtuoso and Spectre are registered trademarks of
+        Cadence Design Systems, Inc. All others are the property of their
+        respective holders.
+
+Protected by U.S. Patents: 
+        5,610,847; 5,790,436; 5,812,431; 5,859,785; 5,949,992; 5,987,238; 
+        6,088,523; 6,101,323; 6,151,698; 6,181,754; 6,260,176; 6,278,964; 
+        6,349,272; 6,374,390; 6,493,849; 6,504,885; 6,618,837; 6,636,839; 
+        6,778,025; 6,832,358; 6,851,097; 6,928,626; 7,024,652; 7,035,782; 
+        7,085,700; 7,143,021; 7,493,240; 7,571,401.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA
+        Security, Inc.
+
+User: buet   Host: cadence   HostID: 7F0100   PID: 6144
+Memory  available: 15.6626 GB  physical: 16.3674 GB
+CPU Type: 12th Gen Intel(R) Core(TM) i9-12900H
+          Processor PhysicalID CoreID Frequency
+              0         0        0     2918.4
+              1         0        1     2918.4
+              2         0        2     2918.4
+              3         0        3     2918.4
+
+
+Simulating `/tmp/r_blk_MODE_MUX_TT.scs' on cadence at 4:50:29 AM, Sun Dec 6,
+        2026 (process id: 6144).
+Current working directory: /tmp.
+Reading file:  /tmp/r_blk_MODE_MUX_TT.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_mos.scs
+Reading file: 
+        /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_mos_iso.scs
+Reading file: 
+        /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_resistor.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/resd_va.va
+Reading link: 
+        /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file: 
+        /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading link: 
+        /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file: 
+        /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/constants.vams
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/rnoise_va.va
+Reading file: 
+        /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_capacitor.scs
+Reading file: 
+        /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_diode.scs
+Reading file: 
+        /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_bipolar.scs
+
+Time for NDB Parsing: CPU = 352.946 ms, elapsed = 352.249 ms.
+Time accumulated: CPU = 352.946 ms, elapsed = 352.249 ms.
+Peak resident memory used = 32.2 Mbytes.
+
+
+Time for Elaboration: CPU = 19.996 ms, elapsed = 16.4521 ms.
+Time accumulated: CPU = 372.942 ms, elapsed = 368.786 ms.
+Peak resident memory used = 35.1 Mbytes.
+
+
+Time for EDB Visiting: CPU = 9.999 ms, elapsed = 2.2099 ms.
+Time accumulated: CPU = 382.941 ms, elapsed = 371.104 ms.
+Peak resident memory used = 35.8 Mbytes.
+
+
+Warning from spectre during initial setup.
+    WARNING (CMI-2477): XDUT.I24.MPO2: `Rds' = 16.5957 uOhm is less than 0.001.
+        Set to 0.
+Notice from spectre during topology check.
+    Only one connection to node `VDRV'.
+
+
+Circuit inventory:
+              nodes 104
+            bsim3v3 178   
+          capacitor 11    
+            vsource 31    
+
+
+Warning from spectre during initial setup.
+    WARNING (CMI-2477): XDUT.I24.MPO2: `Rds' = 16.5957 uOhm is less than 0.001.
+        Set to 0.
+
+
+Time for parsing: CPU = 3.999 ms, elapsed = 21.4441 ms.
+Time accumulated: CPU = 386.94 ms, elapsed = 392.63 ms.
+Peak resident memory used = 36.8 Mbytes.
+
+
+************************************************
+Transient Analysis `tran': time = (0 s -> 96 ns)
+************************************************
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 96 ns
+    step = 96 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             20416
+
+Notice from spectre during transient analysis `tran'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 0 s, elapsed = 3.69096 ms.
+Intrinsic tran analysis time:    CPU = 15.1437 s, elapsed = 15.1534 s.
+Total time required for tran analysis `tran': CPU = 15.1437 s, elapsed =
+        15.1579 s.
+Time accumulated: CPU = 15.5306 s, elapsed = 15.551 s.
+Peak resident memory used = 38.2 Mbytes.
+
+
+Aggregate audit (4:50:45 AM, Sun Dec 6, 2026):
+Time used: CPU = 15.5 s, elapsed = 15.6 s, util. = 99.9%.
+Time spent in licensing: elapsed = 320 ms.
+Peak memory used = 38.2 Mbytes.
+Simulation started at: 4:50:29 AM, Sun Dec 6, 2026, ended at: 4:50:45 AM, Sun
+        Dec 6, 2026, with elapsed time (wall clock): 15.6 s.
+spectre completes with 0 errors, 2 warnings, and 2 notices.

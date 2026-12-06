@@ -120,3 +120,70 @@ Local PDF copies of the textbooks and papers are stored in [`Reference_materials
 | **B4** | S.-M. Kang, Y. Leblebici, *CMOS Digital Integrated Circuits: Analysis and Design*, McGraw-Hill | CMOS circuit analysis, layout design |
 | **B5** | *VLSI design of systematic odd-weight-column byte error detecting SEC-DED code* | Origins of Hamming code |
 
+
+---
+
+## ✅ 5. Implementation Status & Results (Spectre, gpdk090, TT 27 °C 1.2 V unless noted)
+
+All blocks were implemented at transistor level (library `EDAC_HAMMING`, 1268 transistors for `EDAC_TOP`) and simulated with Spectre 12.1 in the Cadence VM. Everything is generated from one design database (`Scripts/design.py`) so the netlists, the Virtuoso schematics and the logic model cannot diverge.
+
+### Functional verification
+
+| Check | Result |
+|---|---|
+| Spectre `EDAC_TOP` vs golden model, 8 scenarios | **55 / 55** vectors match |
+| Spectre `EDAC_TOP`, random vectors (all modes) | **40 / 40** |
+| Gate-level model of the netlist, exhaustive 8192 RX words | 100 % |
+| 1-bit / 2-bit coverage | 3328/3328 corrected, 19968/19968 detected |
+| 3-bit | 76.92 % miscorrected, 23.08 % detected, 0 % silent |
+
+### Table B – XOR styles
+
+| XOR | T | t_p (ps) | P_avg (µW) | PDP (fJ) | V_OH (V) |
+|---|---|---|---|---|---|
+| XOR_CMOS | 12 | 64.4 | 5.87 | 0.378 | 1.231 |
+| XOR_TG | 8 | 60.9 | 2.32 | 0.142 | 1.212 |
+| XOR_PT | 6 | 62.5 | 1.67 | 0.104 | 0.965 |
+
+### Table A – protection overhead
+
+| Config | Transistors | Delay max (ps) | P_avg (µW) |
+|---|---|---|---|
+| Baseline | 32 | 63.8 | 12.78 |
+| +Parity | 212 | 63.8 | 51.14 |
+| +Hamming(12,8) | 584 | 526.1 | 176.36 |
+| +SEC-DED(13,8) | 850 | 613.3 | 267.96 |
+
+### Table D – critical path across PVT
+
+| Corner | Delay (ps) | P_avg (µW) |
+|---|---|---|
+| TT 27 °C 1.2 V | 718.1 | 305.07 |
+| FF / -40 / 1.32 | 405.8 | 361.34 |
+| TT / -40 / 1.2 | 551.0 | 284.27 |
+| TT / 27 / 1.32 | 659.9 | 356.64 |
+| FS / 27 / 1.2 | 742.8 | 322.92 |
+| TT / 27 / 1.08 | 800.4 | 258.74 |
+| SF / 27 / 1.2 | 853.5 | 300.42 |
+| TT / 125 / 1.2 | 1008.3 | 345.83 |
+| SS / 125 / 1.08 | 1675.5 | 268.29 |
+
+### Table E – Monte Carlo (gpdk090 mismatch, 50 runs)
+
+Critical-path delay μ = 729.4 ps, σ = 10.00 ps; power μ = 369.57 µW, σ = 4.543 µW; 50/50 runs functionally correct.
+
+### Repository layout (added)
+
+| Folder | Content |
+|---|---|
+| `Report/` | Final report (.docx / .pdf) |
+| `Figures/Cadence/` | Virtuoso screenshots, file name = circuit name (`sch_<CELL>.png`) |
+| `Figures/Simulation/` | Waveforms and charts plotted from Spectre PSF data |
+| `Spectre_Simulation/` | All generated testbenches + VM run script |
+| `Results/` | `results.json`, logs, verification log |
+| `Scripts/` | design database, verification, testbench/SKILL generators, analysis, report builder |
+| `Virtuoso_SKILL/` | `gen_edac.il` builds library `EDAC_HAMMING` (schematic + symbol of every cell/block) |
+| `Progress/` | Updated progress dashboard |
+
+> Note: `Golden_model/hamming_secded_13_8_golden_model.py` had a misplaced line (moved to the top of the file) that broke execution; it is fixed in this commit.
+

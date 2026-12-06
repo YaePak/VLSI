@@ -1,5 +1,4 @@
-res = run_system(data, Mode.PROTECTED, 1 << pos)
-            #!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 Hamming SEC-DED (13,8) Golden Model — Systematic Form {data[7:0], parity[4:0]}
 Project: VLSI Design Course — EDAC (90 nm CMOS, Cadence Virtuoso)
@@ -351,7 +350,8 @@ def verify_exhaustive_sec_ded() -> None:
 
     for data in range(256):
         for pos in range(13):
-       assert res.data_out == data, f"1-bit fail: data={data:#04x}, pos={pos}"
+            res = run_system(data, Mode.PROTECTED, 1 << pos)
+            assert res.data_out == data, f"1-bit fail: data={data:#04x}, pos={pos}"
             assert res.sec_flag == 1 and res.ded_flag == 0
 
     for data in range(256):

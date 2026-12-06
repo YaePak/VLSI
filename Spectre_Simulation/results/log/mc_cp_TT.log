@@ -1,0 +1,3673 @@
+
+Cadence (R) Virtuoso (R) Spectre (R) Circuit Simulator
+Version 12.1.0.347.isr3 32bit -- 10 Jan 2013
+Copyright (C) 1989-2012 Cadence Design Systems, Inc. All rights reserved
+        worldwide. Cadence, Virtuoso and Spectre are registered trademarks of
+        Cadence Design Systems, Inc. All others are the property of their
+        respective holders.
+
+Protected by U.S. Patents: 
+        5,610,847; 5,790,436; 5,812,431; 5,859,785; 5,949,992; 5,987,238; 
+        6,088,523; 6,101,323; 6,151,698; 6,181,754; 6,260,176; 6,278,964; 
+        6,349,272; 6,374,390; 6,493,849; 6,504,885; 6,618,837; 6,636,839; 
+        6,778,025; 6,832,358; 6,851,097; 6,928,626; 7,024,652; 7,035,782; 
+        7,085,700; 7,143,021; 7,493,240; 7,571,401.
+
+Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA
+        Security, Inc.
+
+User: buet   Host: cadence   HostID: 7F0100   PID: 6329
+Memory  available: 16.0134 GB  physical: 16.3674 GB
+CPU Type: 12th Gen Intel(R) Core(TM) i9-12900H
+          Processor PhysicalID CoreID Frequency
+              0         0        0     2918.4
+              1         0        1     2918.4
+              2         0        2     2918.4
+              3         0        3     2918.4
+
+
+Simulating `/tmp/r_mc_cp_TT.scs' on cadence at 5:15:36 AM, Sun Dec 6, 2026
+        (process id: 6329).
+Current working directory: /tmp.
+Reading file:  /tmp/r_mc_cp_TT.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_mos.scs
+Reading file: 
+        /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_mos_iso.scs
+Reading file: 
+        /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_resistor.scs
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/resd_va.va
+Reading link: 
+        /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file: 
+        /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/disciplines.vams
+Reading link: 
+        /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/constants.h
+Reading file: 
+        /home/buet/cadence/MMSIM121/tools.lnx86/spectre/etc/ahdl/constants.vams
+Reading file:  /home/buet/cadence/gpdk090_v4.6/models/spectre/rnoise_va.va
+Reading file: 
+        /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_capacitor.scs
+Reading file: 
+        /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_diode.scs
+Reading file: 
+        /home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090_bipolar.scs
+
+Time for NDB Parsing: CPU = 437.933 ms, elapsed = 501.231 ms.
+Time accumulated: CPU = 437.933 ms, elapsed = 501.231 ms.
+Peak resident memory used = 32.3 Mbytes.
+
+
+Time for Elaboration: CPU = 245.962 ms, elapsed = 246.152 ms.
+Time accumulated: CPU = 683.895 ms, elapsed = 747.502 ms.
+Peak resident memory used = 49.1 Mbytes.
+
+
+Time for EDB Visiting: CPU = 46.993 ms, elapsed = 56.3419 ms.
+Time accumulated: CPU = 730.888 ms, elapsed = 803.995 ms.
+Peak resident memory used = 63.3 Mbytes.
+
+
+Warning from spectre during initial setup.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.5957 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.5957 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.5957 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.5957 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.5957 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+Notice from spectre during topology check.
+    Only one connection to node `VDRV'.
+
+
+Circuit inventory:
+              nodes 713
+            bsim3v3 1268  
+          capacitor 11    
+            vsource 25    
+
+
+Notice from spectre.
+    1263 warnings suppressed.
+
+
+Time for parsing: CPU = 38.994 ms, elapsed = 46.8569 ms.
+Time accumulated: CPU = 769.882 ms, elapsed = 850.987 ms.
+Peak resident memory used = 69.1 Mbytes.
+
+
+*************************************************
+Monte Carlo Analysis `mc1': iteration = (1 -> 50)
+*************************************************
+Important parameter values:
+    seed = 2026
+    numbins = 50
+    sampling = standard
+    variations = mismatch
+    firstrun = 1
+    numruns = 50
+    donominal = yes
+
+Notice from spectre during Monte Carlo analysis `mc1'.
+    Out of 7 defined mismatch parameters, 4 is not referenced. There are 3804
+        mismatch instances.
+
+
+**** Performing nominal run for `mc1'
+
+**************************************************
+Transient Analysis `tranmc': time = (0 s -> 12 ns)
+**************************************************
+
+Notice from spectre during IC analysis, during transient analysis `tranmc',
+        during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -667.454 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3121
+
+Notice from spectre during transient analysis `tranmc', during Monte Carlo
+        analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 95.986 ms, elapsed = 98.568 ms.
+Intrinsic tran analysis time:    CPU = 18.3092 s, elapsed = 18.6207 s.
+Total time required for tran analysis `tranmc': CPU = 18.4162 s, elapsed =
+        18.7288 s.
+Time accumulated: CPU = 19.1871 s, elapsed = 19.679 s.
+Peak resident memory used = 72.2 Mbytes.
+
+
+**** Performing monte carlo loop for `mc1'
+
+1              0.00% 
+
+Warning from spectre at iteration = 1 during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.4231 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 19.2828 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.5918 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.6664 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.3979 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-001_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre at iteration = 1 during IC analysis, during transient
+        analysis `mc1-001_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -763.362 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3150
+
+Notice from spectre during transient analysis `mc1-001_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 93.986 ms, elapsed = 90.229 ms.
+Intrinsic tran analysis time:    CPU = 18.3652 s, elapsed = 18.4179 s.
+Total time required for tran analysis `mc1-001_tranmc': CPU = 18.4722 s,
+        elapsed = 18.5264 s.
+Time accumulated: CPU = 38.0672 s, elapsed = 38.3533 s.
+Peak resident memory used = 75.1 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-001_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 1              (0 %), step = 1               (0 %)
+2              2.04% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 19.0212 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.3488 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.7771 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 17.3245 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.7365 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-002_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-002_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -869.379 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3150
+
+Notice from spectre during transient analysis `mc1-002_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 0 s, elapsed = 87.1758 ms.
+Intrinsic tran analysis time:    CPU = 18.5102 s, elapsed = 18.2359 s.
+Total time required for tran analysis `mc1-002_tranmc': CPU = 18.5102 s,
+        elapsed = 18.3427 s.
+Time accumulated: CPU = 56.5774 s, elapsed = 56.8342 s.
+Peak resident memory used = 75.1 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-002_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 2           (2.04 %), step = 1            (2.04 %)
+3              4.08% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 15.2415 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.5318 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.1552 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 17.3165 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.3985 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-003_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-003_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -703.287 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3151
+
+Notice from spectre during transient analysis `mc1-003_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 95.985 ms, elapsed = 94.9039 ms.
+Intrinsic tran analysis time:    CPU = 18.8391 s, elapsed = 18.8611 s.
+Total time required for tran analysis `mc1-003_tranmc': CPU = 18.9641 s,
+        elapsed = 18.9787 s.
+Time accumulated: CPU = 75.6875 s (1m  15.7s), elapsed = 75.965 s (1m  16.0s).
+Peak resident memory used = 75.1 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-003_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 3           (4.08 %), step = 1            (2.04 %)
+4              6.12% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.5081 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.5157 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.4786 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 18.0529 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 19.7773 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-004_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-004_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -729.451 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3161
+
+Notice from spectre during transient analysis `mc1-004_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 114.982 ms, elapsed = 106.23 ms.
+Intrinsic tran analysis time:    CPU = 18.2932 s, elapsed = 18.3114 s.
+Total time required for tran analysis `mc1-004_tranmc': CPU = 18.4272 s,
+        elapsed = 18.4376 s.
+Time accumulated: CPU = 94.2597 s (1m  34.3s), elapsed = 94.5475 s (1m 
+        34.5s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-004_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 4           (6.12 %), step = 1            (2.04 %)
+5              8.16% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 13.581 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 18.0674 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.1706 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 15.2952 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.1403 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-005_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-005_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -705.274 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3175
+
+Notice from spectre during transient analysis `mc1-005_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 82.987 ms, elapsed = 84.7478 ms.
+Intrinsic tran analysis time:    CPU = 18.6702 s, elapsed = 18.6811 s.
+Total time required for tran analysis `mc1-005_tranmc': CPU = 18.7731 s,
+        elapsed = 18.7854 s.
+Time accumulated: CPU = 113.178 s (1m  53.2s), elapsed = 113.48 s (1m  53.5s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-005_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 5           (8.16 %), step = 1            (2.04 %)
+6             10.20% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 17.469 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 15.3727 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.4223 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 17.1475 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.5084 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-006_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-006_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -1.00614 mV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3153
+
+Notice from spectre during transient analysis `mc1-006_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 93.986 ms, elapsed = 92.8979 ms.
+Intrinsic tran analysis time:    CPU = 18.2832 s, elapsed = 18.2958 s.
+Total time required for tran analysis `mc1-006_tranmc': CPU = 18.3972 s,
+        elapsed = 18.4085 s.
+Time accumulated: CPU = 131.72 s (2m  11.7s), elapsed = 132.034 s (2m  12.0s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-006_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 6           (10.2 %), step = 1            (2.04 %)
+7             12.24% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 19.151 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.654 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.952 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 17.9156 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.5063 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-007_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-007_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -808.263 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3167
+
+Notice from spectre during transient analysis `mc1-007_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 86.986 ms, elapsed = 81.7199 ms.
+Intrinsic tran analysis time:    CPU = 18.4102 s, elapsed = 18.4237 s.
+Total time required for tran analysis `mc1-007_tranmc': CPU = 18.5152 s,
+        elapsed = 18.5249 s.
+Time accumulated: CPU = 150.385 s (2m  30.4s), elapsed = 150.708 s (2m 
+        30.7s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-007_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 7           (12.2 %), step = 1            (2.04 %)
+8             14.29% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 15.8419 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.7068 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 18.5501 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 15.5104 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 17.7206 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-008_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-008_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -1.01264 mV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3149
+
+Notice from spectre during transient analysis `mc1-008_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 92.986 ms, elapsed = 87.1351 ms.
+Intrinsic tran analysis time:    CPU = 18.2692 s, elapsed = 18.2791 s.
+Total time required for tran analysis `mc1-008_tranmc': CPU = 18.3822 s,
+        elapsed = 18.3851 s.
+Time accumulated: CPU = 168.905 s (2m  48.9s), elapsed = 169.239 s (2m 
+        49.2s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-008_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 8           (14.3 %), step = 1            (2.04 %)
+9             16.33% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.6271 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.5893 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.1912 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.02 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 18.1761 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-009_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-009_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -980.052 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3156
+
+Notice from spectre during transient analysis `mc1-009_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 81.988 ms, elapsed = 86.7271 ms.
+Intrinsic tran analysis time:    CPU = 18.3492 s, elapsed = 18.3577 s.
+Total time required for tran analysis `mc1-009_tranmc': CPU = 18.4522 s,
+        elapsed = 18.465 s.
+Time accumulated: CPU = 187.506 s (3m  7.5s), elapsed = 187.852 s (3m  7.9s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-009_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 9           (16.3 %), step = 1            (2.04 %)
+10            18.37% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 18.1072 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.0376 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.9481 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 14.1298 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 14.7069 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-010_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-010_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -777.211 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3146
+
+Notice from spectre during transient analysis `mc1-010_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 82.987 ms, elapsed = 81.0151 ms.
+Intrinsic tran analysis time:    CPU = 18.4872 s, elapsed = 18.4995 s.
+Total time required for tran analysis `mc1-010_tranmc': CPU = 18.5912 s,
+        elapsed = 18.6012 s.
+Time accumulated: CPU = 206.233 s (3m  26.2s), elapsed = 206.596 s (3m 
+        26.6s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-010_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 10          (18.4 %), step = 1            (2.04 %)
+11            20.41% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.8506 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.5598 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.1456 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.0281 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 17.228 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-011_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-011_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XFLG.I3.MP1:int_s) = -993.211 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3160
+
+Notice from spectre during transient analysis `mc1-011_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 102.985 ms, elapsed = 101.444 ms.
+Intrinsic tran analysis time:    CPU = 18.4792 s, elapsed = 18.493 s.
+Total time required for tran analysis `mc1-011_tranmc': CPU = 18.6032 s,
+        elapsed = 18.6139 s.
+Time accumulated: CPU = 224.98 s (3m  45.0s), elapsed = 225.354 s (3m  45.4s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-011_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 11          (20.4 %), step = 1            (2.04 %)
+12            22.45% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 15.095 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.6728 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.9712 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 15.6666 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.6754 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-012_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-012_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -895.148 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3163
+
+Notice from spectre during transient analysis `mc1-012_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 88.986 ms, elapsed = 87.395 ms.
+Intrinsic tran analysis time:    CPU = 18.4812 s, elapsed = 18.4943 s.
+Total time required for tran analysis `mc1-012_tranmc': CPU = 18.5902 s,
+        elapsed = 18.605 s.
+Time accumulated: CPU = 243.724 s (4m  3.7s), elapsed = 244.108 s (4m  4.1s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-012_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 12          (22.4 %), step = 1            (2.04 %)
+13            24.49% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 18.0125 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 15.68 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 13.5866 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 18.2606 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.5201 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-013_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-013_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -762.78 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3171
+
+Notice from spectre during transient analysis `mc1-013_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 92.986 ms, elapsed = 94.45 ms.
+Intrinsic tran analysis time:    CPU = 18.2492 s, elapsed = 18.2568 s.
+Total time required for tran analysis `mc1-013_tranmc': CPU = 18.3672 s,
+        elapsed = 18.3719 s.
+Time accumulated: CPU = 262.241 s (4m  22.2s), elapsed = 262.63 s (4m  22.6s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-013_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 13          (24.5 %), step = 1            (2.04 %)
+14            26.53% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 14.8278 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 18.7563 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 18.8087 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 19.7756 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.4358 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-014_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-014_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XFLG.I3.MP1:int_s) = -1.47367 mV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3151
+
+Notice from spectre during transient analysis `mc1-014_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 82.987 ms, elapsed = 85.324 ms.
+Intrinsic tran analysis time:    CPU = 18.3442 s, elapsed = 18.3555 s.
+Total time required for tran analysis `mc1-014_tranmc': CPU = 18.4482 s,
+        elapsed = 18.4615 s.
+Time accumulated: CPU = 280.835 s (4m  40.8s), elapsed = 281.24 s (4m  41.2s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-014_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 14          (26.5 %), step = 1            (2.04 %)
+15            28.57% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.7173 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 15.2652 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 17.2128 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 15.6276 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.9527 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-015_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-015_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -815.936 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3141
+
+Notice from spectre during transient analysis `mc1-015_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 92.986 ms, elapsed = 96.2689 ms.
+Intrinsic tran analysis time:    CPU = 18.3452 s, elapsed = 18.3472 s.
+Total time required for tran analysis `mc1-015_tranmc': CPU = 18.4592 s,
+        elapsed = 18.4645 s.
+Time accumulated: CPU = 299.448 s (4m  59.4s), elapsed = 299.853 s (4m 
+        59.9s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-015_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 15          (28.6 %), step = 1            (2.04 %)
+16            30.61% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 19.3087 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 18.6489 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.0571 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 15.4429 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 17.8064 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-016_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-016_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -978.491 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3155
+
+Notice from spectre during transient analysis `mc1-016_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 97.985 ms, elapsed = 98.001 ms.
+Intrinsic tran analysis time:    CPU = 18.4182 s, elapsed = 18.4232 s.
+Total time required for tran analysis `mc1-016_tranmc': CPU = 18.5342 s,
+        elapsed = 18.5426 s.
+Time accumulated: CPU = 318.131 s (5m  18.1s), elapsed = 318.542 s (5m 
+        18.5s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-016_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 16          (30.6 %), step = 1            (2.04 %)
+17            32.65% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 14.8686 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.2872 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 17.4569 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 18.6882 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.6741 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-017_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-017_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -808.842 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3159
+
+Notice from spectre during transient analysis `mc1-017_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 89.986 ms, elapsed = 90.8239 ms.
+Intrinsic tran analysis time:    CPU = 18.5942 s, elapsed = 18.6087 s.
+Total time required for tran analysis `mc1-017_tranmc': CPU = 18.7082 s,
+        elapsed = 18.7191 s.
+Time accumulated: CPU = 336.983 s (5m  37.0s), elapsed = 337.409 s (5m 
+        37.4s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-017_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 17          (32.7 %), step = 1            (2.04 %)
+18            34.69% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.3944 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.7098 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.4131 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 18.4018 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.4062 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-018_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-018_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -855.413 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3153
+
+Notice from spectre during transient analysis `mc1-018_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 82.987 ms, elapsed = 80.26 ms.
+Intrinsic tran analysis time:    CPU = 18.5572 s, elapsed = 18.5705 s.
+Total time required for tran analysis `mc1-018_tranmc': CPU = 18.6602 s,
+        elapsed = 18.6716 s.
+Time accumulated: CPU = 355.797 s (5m  55.8s), elapsed = 356.23 s (5m  56.2s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-018_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 18          (34.7 %), step = 1            (2.04 %)
+19            36.73% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.2754 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 14.7138 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.0742 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.7 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 20.0122 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-019_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-019_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -765.192 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3154
+
+Notice from spectre during transient analysis `mc1-019_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 84.987 ms, elapsed = 95.9651 ms.
+Intrinsic tran analysis time:    CPU = 18.4642 s, elapsed = 18.4502 s.
+Total time required for tran analysis `mc1-019_tranmc': CPU = 18.5592 s,
+        elapsed = 18.5655 s.
+Time accumulated: CPU = 374.511 s (6m  14.5s), elapsed = 374.945 s (6m 
+        14.9s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-019_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 19          (36.7 %), step = 1            (2.04 %)
+20            38.78% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 15.9074 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.9751 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 17.1821 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 17.4548 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 17.2277 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-020_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-020_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XFLG.I3.MP1:int_s) = -942.407 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3178
+
+Notice from spectre during transient analysis `mc1-020_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 82.987 ms, elapsed = 83.22 ms.
+Intrinsic tran analysis time:    CPU = 18.5842 s, elapsed = 18.5991 s.
+Total time required for tran analysis `mc1-020_tranmc': CPU = 18.6782 s,
+        elapsed = 18.7021 s.
+Time accumulated: CPU = 393.343 s (6m  33.3s), elapsed = 393.8 s (6m  33.8s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-020_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 20          (38.8 %), step = 1            (2.04 %)
+21            40.82% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.9152 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.7309 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 17.5696 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 17.5782 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 18.7226 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-021_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-021_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XFLG.I3.MP1:int_s) = -836.282 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3163
+
+Notice from spectre during transient analysis `mc1-021_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 87.986 ms, elapsed = 85.7382 ms.
+Intrinsic tran analysis time:    CPU = 18.3092 s, elapsed = 18.3242 s.
+Total time required for tran analysis `mc1-021_tranmc': CPU = 18.4172 s,
+        elapsed = 18.4302 s.
+Time accumulated: CPU = 411.922 s (6m  51.9s), elapsed = 412.387 s (6m 
+        52.4s).
+Peak resident memory used = 75.2 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-021_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 21          (40.8 %), step = 1            (2.04 %)
+22            42.86% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 17.9181 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.2609 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 17.5345 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 14.876 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.8689 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-022_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-022_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XFLG.I3.MP1:int_s) = -943.943 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3137
+
+Notice from spectre during transient analysis `mc1-022_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 82.988 ms, elapsed = 84.6441 ms.
+Intrinsic tran analysis time:    CPU = 18.2042 s, elapsed = 18.2096 s.
+Total time required for tran analysis `mc1-022_tranmc': CPU = 18.3072 s,
+        elapsed = 18.314 s.
+Time accumulated: CPU = 430.386 s (7m  10.4s), elapsed = 430.852 s (7m 
+        10.9s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-022_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 22          (42.9 %), step = 1            (2.04 %)
+23            44.90% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 18.0385 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.2445 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 17.4713 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 18.2192 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 13.7655 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-023_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-023_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -769.27 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3160
+
+Notice from spectre during transient analysis `mc1-023_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 102.984 ms, elapsed = 100.274 ms.
+Intrinsic tran analysis time:    CPU = 18.5322 s, elapsed = 18.5443 s.
+Total time required for tran analysis `mc1-023_tranmc': CPU = 18.6532 s,
+        elapsed = 18.6651 s.
+Time accumulated: CPU = 449.195 s (7m  29.2s), elapsed = 449.671 s (7m 
+        29.7s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-023_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 23          (44.9 %), step = 1            (2.04 %)
+24            46.94% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.98 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 19.1781 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.9782 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 15.7183 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 17.3896 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-024_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-024_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -758.933 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3165
+
+Notice from spectre during transient analysis `mc1-024_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 92.986 ms, elapsed = 88.892 ms.
+Intrinsic tran analysis time:    CPU = 18.4332 s, elapsed = 18.4462 s.
+Total time required for tran analysis `mc1-024_tranmc': CPU = 18.5462 s,
+        elapsed = 18.5543 s.
+Time accumulated: CPU = 467.886 s (7m  47.9s), elapsed = 468.373 s (7m 
+        48.4s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-024_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 24          (46.9 %), step = 1            (2.04 %)
+25            48.98% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 19.8343 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 15.7976 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 18.7256 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.3699 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.7847 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-025_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-025_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XFLG.I3.MP1:int_s) = -734.383 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3165
+
+Notice from spectre during transient analysis `mc1-025_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 72.989 ms, elapsed = 71.274 ms.
+Intrinsic tran analysis time:    CPU = 18.2252 s, elapsed = 18.2365 s.
+Total time required for tran analysis `mc1-025_tranmc': CPU = 18.3172 s,
+        elapsed = 18.3267 s.
+Time accumulated: CPU = 486.348 s (8m  6.3s), elapsed = 486.844 s (8m  6.8s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-025_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 25            (49 %), step = 1            (2.04 %)
+26            51.02% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.9257 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 18.277 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.1115 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.9985 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.638 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-026_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-026_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -857.758 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3163
+
+Notice from spectre during transient analysis `mc1-026_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 82.987 ms, elapsed = 82.083 ms.
+Intrinsic tran analysis time:    CPU = 18.1762 s, elapsed = 18.1792 s.
+Total time required for tran analysis `mc1-026_tranmc': CPU = 18.2692 s,
+        elapsed = 18.2803 s.
+Time accumulated: CPU = 504.772 s (8m  24.8s), elapsed = 505.271 s (8m 
+        25.3s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-026_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 26            (51 %), step = 1            (2.04 %)
+27            53.06% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 15.793 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.0918 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.6675 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 17.7857 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.2857 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-027_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-027_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -904.354 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3146
+
+Notice from spectre during transient analysis `mc1-027_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 82.987 ms, elapsed = 82.4661 ms.
+Intrinsic tran analysis time:    CPU = 25.0242 s, elapsed = 25.0325 s.
+Total time required for tran analysis `mc1-027_tranmc': CPU = 25.1232 s,
+        elapsed = 25.1349 s.
+Time accumulated: CPU = 530.045 s (8m  50.0s), elapsed = 530.555 s (8m 
+        50.6s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-027_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 27          (53.1 %), step = 1            (2.04 %)
+28            55.10% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.5722 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.2075 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 18.9691 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.3444 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 20.4167 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-028_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-028_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -684.494 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3150
+
+Notice from spectre during transient analysis `mc1-028_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 188.971 ms, elapsed = 184.37 ms.
+Intrinsic tran analysis time:    CPU = 37.7503 s, elapsed = 37.7717 s.
+Total time required for tran analysis `mc1-028_tranmc': CPU = 37.9682 s,
+        elapsed = 37.9899 s.
+Time accumulated: CPU = 568.308 s (9m  28.3s), elapsed = 568.835 s (9m 
+        28.8s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-028_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 28          (55.1 %), step = 1            (2.04 %)
+29            57.14% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 15.6698 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.6768 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.6839 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 15.4716 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.8912 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-029_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-029_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -846.522 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3162
+
+Notice from spectre during transient analysis `mc1-029_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 154.976 ms, elapsed = 128.834 ms.
+Intrinsic tran analysis time:    CPU = 36.8684 s, elapsed = 36.8802 s.
+Total time required for tran analysis `mc1-029_tranmc': CPU = 37.0344 s,
+        elapsed = 37.0392 s.
+Time accumulated: CPU = 605.636 s (10m  5.6s), elapsed = 606.178 s (10m 
+        6.2s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-029_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 29          (57.1 %), step = 1            (2.04 %)
+30            59.18% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.9476 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.3078 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.5339 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 18.4949 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 17.1272 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-030_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-030_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -925.331 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3142
+
+Notice from spectre during transient analysis `mc1-030_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 159.975 ms, elapsed = 159.587 ms.
+Intrinsic tran analysis time:    CPU = 36.8884 s, elapsed = 36.9049 s.
+Total time required for tran analysis `mc1-030_tranmc': CPU = 37.0784 s,
+        elapsed = 37.0976 s.
+Time accumulated: CPU = 643.013 s (10m  43.0s), elapsed = 643.573 s (10m 
+        43.6s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-030_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 30          (59.2 %), step = 1            (2.04 %)
+31            61.22% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.7366 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.9204 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 18.593 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 14.5516 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.6512 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-031_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-031_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -834.098 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3139
+
+Notice from spectre during transient analysis `mc1-031_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 169.974 ms, elapsed = 175.333 ms.
+Intrinsic tran analysis time:    CPU = 37.0374 s, elapsed = 37.0613 s.
+Total time required for tran analysis `mc1-031_tranmc': CPU = 37.2483 s,
+        elapsed = 37.2741 s.
+Time accumulated: CPU = 680.521 s (11m  20.5s), elapsed = 681.102 s (11m 
+        21.1s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-031_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 31          (61.2 %), step = 1            (2.04 %)
+32            63.27% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 18.4234 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 18.1289 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 18.5785 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 14.6023 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.5001 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-032_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-032_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -631.642 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3166
+
+Notice from spectre during transient analysis `mc1-032_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 92.986 ms, elapsed = 92.6809 ms.
+Intrinsic tran analysis time:    CPU = 37.0774 s, elapsed = 37.0898 s.
+Total time required for tran analysis `mc1-032_tranmc': CPU = 37.2023 s,
+        elapsed = 37.2105 s.
+Time accumulated: CPU = 718.026 s (11m  58.0s), elapsed = 718.616 s (11m 
+        58.6s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-032_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 32          (63.3 %), step = 1            (2.04 %)
+33            65.31% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.6058 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.1169 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 17.4775 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 20.0274 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 17.207 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-033_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-033_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -1.00554 mV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3141
+
+Notice from spectre during transient analysis `mc1-033_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 162.975 ms, elapsed = 160.801 ms.
+Intrinsic tran analysis time:    CPU = 40.2309 s, elapsed = 40.2508 s.
+Total time required for tran analysis `mc1-033_tranmc': CPU = 40.4309 s,
+        elapsed = 40.4495 s.
+Time accumulated: CPU = 758.743 s (12m  38.7s), elapsed = 759.355 s (12m 
+        39.4s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-033_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 33          (65.3 %), step = 1            (2.04 %)
+34            67.35% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.6913 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.6198 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.6491 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 18.1446 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 17.765 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-034_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-034_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -688.46 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3160
+
+Notice from spectre during transient analysis `mc1-034_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 182.973 ms, elapsed = 183.115 ms.
+Intrinsic tran analysis time:    CPU = 43.9793 s, elapsed = 43.9943 s.
+Total time required for tran analysis `mc1-034_tranmc': CPU = 44.2053 s,
+        elapsed = 44.2206 s.
+Time accumulated: CPU = 803.262 s (13m  23.3s), elapsed = 803.891 s (13m 
+        23.9s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-034_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 34          (67.3 %), step = 1            (2.04 %)
+35            69.39% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.4145 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 15.9041 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 19.0129 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 15.6094 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.248 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-035_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-035_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -1.14843 mV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3140
+
+Notice from spectre during transient analysis `mc1-035_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 165.975 ms, elapsed = 171.696 ms.
+Intrinsic tran analysis time:    CPU = 42.1586 s, elapsed = 42.1783 s.
+Total time required for tran analysis `mc1-035_tranmc': CPU = 42.3656 s,
+        elapsed = 42.3859 s.
+Time accumulated: CPU = 846.061 s (14m  6.1s), elapsed = 846.712 s (14m 
+        6.7s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-035_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 35          (69.4 %), step = 1            (2.04 %)
+36            71.43% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 14.3296 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.6242 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 14.5618 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.2452 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.6691 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-036_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-036_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -850.597 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3155
+
+Notice from spectre during transient analysis `mc1-036_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 150.977 ms, elapsed = 155.135 ms.
+Intrinsic tran analysis time:    CPU = 43.8383 s, elapsed = 43.8557 s.
+Total time required for tran analysis `mc1-036_tranmc': CPU = 44.0383 s,
+        elapsed = 44.0564 s.
+Time accumulated: CPU = 890.468 s (14m  50.5s), elapsed = 891.136 s (14m 
+        51.1s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-036_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 36          (71.4 %), step = 1            (2.04 %)
+37            73.47% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.8493 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.6725 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.0227 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.1964 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.6441 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-037_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-037_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -936.519 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3153
+
+Notice from spectre during transient analysis `mc1-037_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 220.967 ms, elapsed = 214.562 ms.
+Intrinsic tran analysis time:    CPU = 46.5629 s, elapsed = 46.5914 s.
+Total time required for tran analysis `mc1-037_tranmc': CPU = 46.8259 s,
+        elapsed = 46.8586 s.
+Time accumulated: CPU = 937.616 s (15m  37.6s), elapsed = 938.318 s (15m 
+        38.3s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-037_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 37          (73.5 %), step = 1            (2.04 %)
+38            75.51% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.1666 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.1173 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.6175 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 17.1148 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.4229 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-038_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-038_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -716.371 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3179
+
+Notice from spectre during transient analysis `mc1-038_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 209.969 ms, elapsed = 200.716 ms.
+Intrinsic tran analysis time:    CPU = 20.6639 s, elapsed = 20.6903 s.
+Total time required for tran analysis `mc1-038_tranmc': CPU = 20.9088 s,
+        elapsed = 20.9316 s.
+Time accumulated: CPU = 958.841 s (15m  58.8s), elapsed = 959.573 s (15m 
+        59.6s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-038_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 38          (75.5 %), step = 1            (2.04 %)
+39            77.55% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 17.3522 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 18.9253 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 17.9537 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.4963 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.4477 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-039_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-039_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -990.916 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3157
+
+Notice from spectre during transient analysis `mc1-039_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 78.988 ms, elapsed = 79.3691 ms.
+Intrinsic tran analysis time:    CPU = 15.6366 s, elapsed = 15.6498 s.
+Total time required for tran analysis `mc1-039_tranmc': CPU = 15.7356 s,
+        elapsed = 15.7477 s.
+Time accumulated: CPU = 974.717 s (16m  14.7s), elapsed = 975.459 s (16m 
+        15.5s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-039_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 39          (77.6 %), step = 1            (2.04 %)
+40            79.59% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 15.8331 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 17.3157 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.31 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 18.2191 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 14.0307 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-040_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-040_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -977.234 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3168
+
+Notice from spectre during transient analysis `mc1-040_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 82.988 ms, elapsed = 79.3779 ms.
+Intrinsic tran analysis time:    CPU = 15.7066 s, elapsed = 15.7121 s.
+Total time required for tran analysis `mc1-040_tranmc': CPU = 15.8106 s,
+        elapsed = 15.8107 s.
+Time accumulated: CPU = 990.672 s (16m  30.7s), elapsed = 991.41 s (16m 
+        31.4s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-040_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 40          (79.6 %), step = 1            (2.04 %)
+41            81.63% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.2203 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 18.1464 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 18.2296 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 14.9654 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.6775 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-041_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-041_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -959.337 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3158
+
+Notice from spectre during transient analysis `mc1-041_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 70.989 ms, elapsed = 72.9189 ms.
+Intrinsic tran analysis time:    CPU = 15.4267 s, elapsed = 15.433 s.
+Total time required for tran analysis `mc1-041_tranmc': CPU = 15.5196 s,
+        elapsed = 15.5249 s.
+Time accumulated: CPU = 1.00633 ks (16m  46.3s), elapsed = 1.00707 ks (16m 
+        47.1s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-041_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 41          (81.6 %), step = 1            (2.04 %)
+42            83.67% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 17.49 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.0679 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.8275 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 17.9102 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 19.7892 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-042_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-042_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -1.03101 mV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3147
+
+Notice from spectre during transient analysis `mc1-042_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 72.989 ms, elapsed = 67.3032 ms.
+Intrinsic tran analysis time:    CPU = 15.6556 s, elapsed = 15.6664 s.
+Total time required for tran analysis `mc1-042_tranmc': CPU = 15.7386 s,
+        elapsed = 15.7521 s.
+Time accumulated: CPU = 1.0222 ks (17m  2.2s), elapsed = 1.02296 ks (17m 
+        3.0s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-042_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 42          (83.7 %), step = 1            (2.04 %)
+43            85.71% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 14.7836 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 15.893 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 17.9754 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 13.0822 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.7569 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-043_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-043_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -1.1699 mV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3153
+
+Notice from spectre during transient analysis `mc1-043_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 71.989 ms, elapsed = 77.621 ms.
+Intrinsic tran analysis time:    CPU = 15.5666 s, elapsed = 15.5654 s.
+Total time required for tran analysis `mc1-043_tranmc': CPU = 15.6606 s,
+        elapsed = 15.6618 s.
+Time accumulated: CPU = 1.03801 ks (17m  18.0s), elapsed = 1.03876 ks (17m 
+        18.8s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-043_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 43          (85.7 %), step = 1            (2.04 %)
+44            87.76% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.4364 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.4445 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.6376 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.0469 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.0672 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-044_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-044_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -767.689 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3147
+
+Notice from spectre during transient analysis `mc1-044_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 70.989 ms, elapsed = 74.307 ms.
+Intrinsic tran analysis time:    CPU = 15.5736 s, elapsed = 15.5739 s.
+Total time required for tran analysis `mc1-044_tranmc': CPU = 15.6666 s,
+        elapsed = 15.6683 s.
+Time accumulated: CPU = 1.05381 ks (17m  33.8s), elapsed = 1.05457 ks (17m 
+        34.6s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-044_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 44          (87.8 %), step = 1            (2.04 %)
+45            89.80% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.8152 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 15.3358 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 18.6351 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 14.0754 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 14.4692 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-045_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-045_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -889.913 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3150
+
+Notice from spectre during transient analysis `mc1-045_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 71.989 ms, elapsed = 72.3259 ms.
+Intrinsic tran analysis time:    CPU = 15.7126 s, elapsed = 15.7173 s.
+Total time required for tran analysis `mc1-045_tranmc': CPU = 15.8066 s,
+        elapsed = 15.8088 s.
+Time accumulated: CPU = 1.06975 ks (17m  49.8s), elapsed = 1.07052 ks (17m 
+        50.5s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-045_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 45          (89.8 %), step = 1            (2.04 %)
+46            91.84% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 15.1691 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.8031 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 17.5564 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 15.2605 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.87 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-046_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-046_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -1.33941 mV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3147
+
+Notice from spectre during transient analysis `mc1-046_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 72.989 ms, elapsed = 71.579 ms.
+Intrinsic tran analysis time:    CPU = 15.6006 s, elapsed = 15.6044 s.
+Total time required for tran analysis `mc1-046_tranmc': CPU = 15.6916 s,
+        elapsed = 15.6939 s.
+Time accumulated: CPU = 1.08558 ks (18m  5.6s), elapsed = 1.08635 ks (18m 
+        6.4s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-046_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 46          (91.8 %), step = 1            (2.04 %)
+47            93.88% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 14.7468 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.8094 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.183 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.5419 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.5438 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-047_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-047_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I29.MP1:int_s) = -952.504 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3149
+
+Notice from spectre during transient analysis `mc1-047_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 80.988 ms, elapsed = 72.505 ms.
+Intrinsic tran analysis time:    CPU = 15.5696 s, elapsed = 15.5789 s.
+Total time required for tran analysis `mc1-047_tranmc': CPU = 15.6626 s,
+        elapsed = 15.6691 s.
+Time accumulated: CPU = 1.10138 ks (18m  21.4s), elapsed = 1.10217 ks (18m 
+        22.2s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-047_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 47          (93.9 %), step = 1            (2.04 %)
+48            95.92% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.7355 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 18.8769 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 15.7308 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 15.4234 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 18.7969 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-048_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-048_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I44.MP1:int_s) = -725.421 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3162
+
+Notice from spectre during transient analysis `mc1-048_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 82.988 ms, elapsed = 76.3509 ms.
+Intrinsic tran analysis time:    CPU = 15.6426 s, elapsed = 15.6475 s.
+Total time required for tran analysis `mc1-048_tranmc': CPU = 15.7466 s,
+        elapsed = 15.7442 s.
+Time accumulated: CPU = 1.11726 ks (18m  37.3s), elapsed = 1.11805 ks (18m 
+        38.0s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-048_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 48          (95.9 %), step = 1            (2.04 %)
+49            97.96% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 19.3778 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 16.2229 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 16.3436 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.8264 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 15.1476 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-049_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-049_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XFLG.I3.MP1:int_s) = -736.962 uV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3150
+
+Notice from spectre during transient analysis `mc1-049_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 71.989 ms, elapsed = 68.5291 ms.
+Intrinsic tran analysis time:    CPU = 15.5456 s, elapsed = 15.6179 s.
+Total time required for tran analysis `mc1-049_tranmc': CPU = 15.6396 s,
+        elapsed = 15.7053 s.
+Time accumulated: CPU = 1.13304 ks (18m  53.0s), elapsed = 1.13389 ks (18m 
+        53.9s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-049_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 49            (98 %), step = 1            (2.04 %)
+50           100.00% 
+
+Warning from spectre during Monte Carlo analysis `mc1'.
+    WARNING (CMI-2477): XDUT.XMUX.I33.MP0: `Rds' = 16.8381 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP1: `Rds' = 13.9509 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I32.MP0: `Rds' = 14.7826 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I30.MP0: `Rds' = 16.8305 uOhm is less than
+        0.001. Set to 0.
+    WARNING (CMI-2477): XDUT.XMUX.I29.MP1: `Rds' = 16.894 uOhm is less than
+        0.001. Set to 0.
+        Further occurrences of this warning will be suppressed.
+
+
+**********************************************************
+Transient Analysis `mc1-050_tranmc': time = (0 s -> 12 ns)
+**********************************************************
+
+Notice from spectre during IC analysis, during transient analysis
+        `mc1-050_tranmc', during Monte Carlo analysis `mc1'.
+    GminDC = 1 pS is large enough to noticeably affect the DC solution.
+        dV(XDUT.XDEC.XLOC.I34.MP1:int_s) = -1.04443 mV
+        Use the `gmin_check' option to eliminate or expand this report.
+
+Important parameter values:
+    start = 0 s
+    outputstart = 0 s
+    stop = 12 ns
+    step = 12 ps
+    maxstep = 5 ps
+    ic = all
+    useprevic = no
+    skipdc = no
+    reltol = 100e-06
+    abstol(V) = 1 uV
+    abstol(I) = 1 pA
+    temp = 27 C
+    tnom = 27 C
+    tempeffects = all
+    errpreset = moderate
+    method = traponly
+    lteratio = 3.5
+    relref = sigglobal
+    cmin = 0 F
+    gmin = 1 pS
+
+......9......8......7......6......5......4......3......2......1......0
+Number of accepted tran steps =             3142
+
+Notice from spectre during transient analysis `mc1-050_tranmc', during Monte
+        Carlo analysis `mc1'.
+    Trapezoidal ringing is detected during tran analysis.
+        Please use method=trap for better results and performance.
+
+Initial condition solution time: CPU = 72.989 ms, elapsed = 76.421 ms.
+Intrinsic tran analysis time:    CPU = 15.5696 s, elapsed = 15.5764 s.
+Total time required for tran analysis `mc1-050_tranmc': CPU = 15.6636 s,
+        elapsed = 15.6721 s.
+Time accumulated: CPU = 1.14884 ks (19m  8.8s), elapsed = 1.1497 ks (19m 
+        9.7s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Notice from spectre during transient analysis `mc1-050_tranmc', during Monte
+        Carlo analysis `mc1'.
+    629 warnings suppressed.
+
+    mc1: iteration = 50           (100 %), step = 1            (2.04 %)
+Total time required for montecarlo analysis `mc1': CPU = 1.14821 ks (19m 
+        8.2s), elapsed = 1.14899 ks (19m  9.0s).
+Time accumulated: CPU = 1.14898 ks (19m  9.0s), elapsed = 1.14984 ks (19m 
+        9.8s).
+Peak resident memory used = 75.3 Mbytes.
+
+
+Aggregate audit (5:34:46 AM, Sun Dec 6, 2026):
+Time used: CPU = 1.15 ks (19m  9.0s), elapsed = 1.15 ks (19m  9.9s), util. =
+        99.9%.
+Time spent in licensing: elapsed = 342 ms.
+Peak memory used = 75.3 Mbytes.
+Simulation started at: 5:15:36 AM, Sun Dec 6, 2026, ended at: 5:34:46 AM, Sun
+        Dec 6, 2026, with elapsed time (wall clock): 1.15 ks (19m  9.9s).
+spectre completes with 0 errors, 255 warnings, and 155 notices.

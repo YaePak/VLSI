@@ -1,0 +1,38 @@
+cell INV        2T  truth-table (switch level) PASS
+cell NAND2      4T  truth-table (switch level) PASS
+cell NAND3      6T  truth-table (switch level) PASS
+cell NOR2       4T  truth-table (switch level) PASS
+cell NOR3       6T  truth-table (switch level) PASS
+cell XOR_CMOS  12T  truth-table (switch level) PASS
+cell XOR_TG     8T  truth-table (switch level) PASS
+cell XOR_PT     6T  truth-table (switch level) PASS
+cell MUX2      10T  truth-table (switch level) PASS
+cell BUF        4T  truth-table (switch level) PASS
+HAM_ENC exhaustive 256 data words: PASS
+HAM_DEC exhaustive 8192 received words (data_out, SEC, DED, ERR): PASS
+EDAC_TOP vs team CSV (8 scenarios, 55 vectors): PASS
+EDAC_TOP vs golden run_system, 20000 random (mode,data,err): PASS
+TableC 1-bit corrected: 3328/3328
+TableC 2-bit detected : 19968/19968
+TableC 3-bit detected(DED)=16896 miscorrected=56320 data-ok=0 of 73216
+RAW vs PROTECTED (1-bit data errors, 2048 cases): RAW ok=0 PROT ok=2048
+TCOUNT INV            2
+TCOUNT NAND2          4
+TCOUNT NOR2           4
+TCOUNT MUX2          10
+TCOUNT XOR_CMOS      12
+TCOUNT XOR_TG         8
+TCOUNT XOR_PT         6
+TCOUNT HAM_ENC      228
+TCOUNT ERR_INJ      240
+TCOUNT SYN_GEN      360
+TCOUNT ERR_LOC      120
+TCOUNT BIT_COR       96
+TCOUNT FLAG_LOG      46
+TCOUNT HAM_DEC      622
+TCOUNT MODE_MUX     178
+TCOUNT EDAC_TOP    1268
+TCOUNT CFG_BASE      32
+TCOUNT CFG_PARITY   212
+TCOUNT CFG_HAM12    584
+TCOUNT CFG_SECDED   850

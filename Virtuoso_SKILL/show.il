@@ -1,0 +1,20 @@
+; show.il - step through EDAC_HAMMING cellviews with F5 (next) / F6 (prev)
+edacViews = list(list("EDAC_TOP" "schematic") list("HAM_ENC" "schematic") list("ERR_INJ" "schematic") list("HAM_DEC" "schematic") list("SYN_GEN" "schematic") list("ERR_LOC" "schematic") list("BIT_COR" "schematic") list("FLAG_LOG" "schematic") list("MODE_MUX" "schematic") list("INV" "schematic") list("BUF" "schematic") list("NAND2" "schematic") list("NAND3" "schematic") list("NOR2" "schematic") list("NOR3" "schematic") list("MUX2" "schematic") list("XOR_CMOS" "schematic") list("XOR_TG" "schematic") list("XOR_PT" "schematic") list("CFG_BASE" "schematic") list("CFG_PARITY" "schematic") list("CFG_HAM12" "schematic") list("CFG_SECDED" "schematic") list("EDAC_TOP" "symbol") list("HAM_ENC" "symbol") list("ERR_INJ" "symbol") list("HAM_DEC" "symbol") list("MODE_MUX" "symbol") list("XOR_CMOS" "symbol") list("INV" "symbol") list("MUX2" "symbol"))
+edacIdx = -1
+edacWin = nil
+procedure(edacOpenIdx(i)
+  let((v cv)
+    when(i < 0 i = 0) when(i >= length(edacViews) i = length(edacViews) - 1)
+    edacIdx = i  v = nth(i edacViews)
+    when(edacWin && windowp(edacWin) hiCloseWindow(edacWin))
+    edacWin = geOpen(?lib "EDAC_HAMMING" ?cell car(v) ?view cadr(v) ?mode "r")
+    when(edacWin
+      hiResizeWindow(edacWin list(list(0 30) list(1915 1050)))
+      hiFit(edacWin))
+    printf("EDAC_SHOW %d %s %s\n" i car(v) cadr(v))))
+procedure(edacNext() edacOpenIdx(edacIdx + 1))
+procedure(edacPrev() edacOpenIdx(edacIdx - 1))
+foreach(app list("Command Interpreter" "Schematics" "Symbol")
+  hiSetBindKey(app "<Key>F5" "edacNext()")
+  hiSetBindKey(app "<Key>F6" "edacPrev()"))
+printf("EDAC_SHOW_READY %d views\n" length(edacViews))
