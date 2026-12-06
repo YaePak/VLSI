@@ -70,17 +70,17 @@ h2("2.3. Thiết kế chi tiết các khối con")
 h3("2.3.1. Khối mã hóa HAM_ENC")
 para("Năm bit chẵn lẻ được tạo bằng các cây XOR2 cân bằng: p1, p2 và p_ov có 5–6 ngõ vào (độ sâu 3 tầng), p4 và p8 có 4 ngõ vào (độ sâu 2 tầng); tổng cộng 19 XOR2 = %d transistor. Dữ liệu cw[12:5] được nối thẳng nên không thêm trễ." % TC["HAM_ENC"])
 figure(shot("sch_HAM_ENC"), "Schematic khối HAM_ENC")
-figure(FIG + "/sim_HAM_ENC_waveform.png", "Dạng sóng mô phỏng Spectre khối HAM_ENC")
+figure(shot("viva_blk_HAM_ENC"), "Dạng sóng Spectre khối HAM_ENC trên ViVA")
 h3("2.3.2. Khối bơm lỗi điều khiển được ERR_INJ")
 para("Mỗi bit từ mã đi qua một XOR2 với tín hiệu e_i = ERR_i · EN (NAND2 + INV). Nhờ mặt nạ 13 bit độc lập, khối có thể bơm đồng thời 1, 2 hoặc 3 bit (hoặc nhiều hơn) ở bất kỳ vị trí dữ liệu hay chẵn lẻ nào. Tổng cộng %d transistor." % TC["ERR_INJ"])
 figure(shot("sch_ERR_INJ"), "Schematic khối ERR_INJ")
-figure(FIG + "/sim_ERR_INJ_waveform.png", "Dạng sóng mô phỏng Spectre khối ERR_INJ")
+figure(shot("viva_blk_ERR_INJ"), "Dạng sóng Spectre khối ERR_INJ trên ViVA")
 h3("2.3.3. Khối giải mã và sửa lỗi HAM_DEC")
 para("%s mô tả cấu trúc Decoder gồm bốn khối con: SYN_GEN (31 XOR2, %d T) tính S3..S0 và s_ov bằng cây cân bằng 13 ngõ vào độ sâu 4; ERR_LOC (%d T) giải mã 8 vị trí dữ liệu bằng hàm AND 5 biến thực hiện bằng NAND3–NAND2–NOR2; BIT_COR gồm 8 XOR2 (%d T); FLAG_LOG (%d T) tạo SNZ = S3+S2+S1+S0, SOOR = S3·S2·(S1+S0), SEC = s_ov·¬SOOR, DED = ¬s_ov·SNZ + s_ov·SOOR và ERR = s_ov + SNZ. Tổng Decoder %d transistor."
      % (nextfig(), TC["SYN_GEN"], TC["ERR_LOC"], TC["BIT_COR"], TC["FLAG_LOG"], TC["HAM_DEC"]))
 figure(FIG + "/diagram_HAM_DEC_block.png", "Cấu trúc khối HAM_DEC")
 figure(shot("sch_HAM_DEC"), "Schematic khối HAM_DEC trên Virtuoso")
-figure(FIG + "/sim_HAM_DEC_waveform.png", "Dạng sóng mô phỏng Spectre khối HAM_DEC")
+figure(shot("viva_blk_HAM_DEC"), "Dạng sóng Spectre khối HAM_DEC trên ViVA")
 figure(shot("sch_SYN_GEN"), "Schematic khối SYN_GEN (cây XOR tạo syndrome)")
 figure(shot("sch_ERR_LOC"), "Schematic khối ERR_LOC (bộ định vị lỗi)")
 figure(shot("sch_BIT_COR"), "Schematic khối BIT_COR (bộ sửa bit)")
@@ -88,7 +88,7 @@ figure(shot("sch_FLAG_LOG"), "Schematic khối FLAG_LOG (logic cờ SEC/DED/ERR)
 h3("2.3.4. Khối chọn chế độ MODE_MUX và các cấu hình so sánh")
 para("Mỗi bit ra dùng hai MUX2 nối tầng: tầng 1 do M0 chọn giữa D và RX[12:5], tầng 2 do M1 chọn giữa kết quả đó và ngõ ra Decoder. MUX2 kiểu cổng truyền có đệm hai tầng đảo để phục hồi biên độ và lái tải. Ba cờ được AND với M1. Tổng %d transistor." % TC["MODE_MUX"])
 figure(shot("sch_MODE_MUX"), "Schematic khối MODE_MUX")
-figure(FIG + "/sim_MODE_MUX_waveform.png", "Dạng sóng mô phỏng Spectre khối MODE_MUX")
+figure(shot("viva_blk_MODE_MUX"), "Dạng sóng Spectre khối MODE_MUX trên ViVA")
 table("Bốn cấu hình so sánh (Bảng A) và số transistor", ["Cấu hình", "Cấu trúc", "Số transistor"],
       [["Baseline", "8 BUF, không bảo vệ", TC["CFG_BASE"]], ["+Parity", "7 XOR mã hóa + 8 XOR kiểm tra + 8 BUF, chỉ phát hiện lỗi lẻ", TC["CFG_PARITY"]],
        ["+Hamming (12,8)", "4 cây XOR mã hóa + 4 cây syndrome + 8 AND4 + 8 XOR sửa (SEC)", TC["CFG_HAM12"]],
@@ -137,10 +137,8 @@ for k in ["INV", "BUF", "NAND2", "NAND3", "NOR2", "NOR3", "MUX2", "XOR_CMOS", "X
 table("Đặc tính cell ở TT, 1,2 V, 27 °C, CL = 10 fF, chu kỳ chuyển trạng thái 2 ns",
       ["Cell", "T", "t_pLH (ps)", "t_pHL (ps)", "t_p (ps)", "P_avg (µW)", "P_leak (nW)", "PDP (fJ)", "V_OH (V)"], rows,
       widths=[2.3, 1, 1.8, 1.8, 1.6, 1.9, 2, 1.7, 1.7], size=9.5)
-figure(FIG + "/sim_INV_waveform.png", "Dạng sóng mô phỏng cổng INV")
-figure(FIG + "/sim_NAND2_waveform.png", "Dạng sóng mô phỏng cổng NAND2")
-figure(FIG + "/sim_NOR2_waveform.png", "Dạng sóng mô phỏng cổng NOR2")
-figure(FIG + "/sim_MUX2_waveform.png", "Dạng sóng mô phỏng MUX2")
+for _c in ["INV", "BUF", "NAND2", "NAND3", "NOR2", "NOR3", "MUX2"]:
+    figure(shot("viva_cell_" + _c), "Dạng sóng Spectre cell %s trên ViVA (Virtuoso Visualization & Analysis XL)" % _c, width=15)
 x1, x2, x3 = c["XOR_CMOS"], c["XOR_TG"], c["XOR_PT"]
 para("Ba kiểu XOR được so sánh trong Bảng B (%s) và %s. XOR transistor thông chỉ cần %d transistor (ít hơn 50 %% so với CMOS tĩnh) và có công suất thấp nhất (%s µW), nhưng V_OH chỉ đạt %.3f V do nMOS không truyền trọn mức 1 và t_pLH lớn (%s ps). XOR cổng truyền đạt cân bằng tốt nhất: %d transistor, t_p = %s ps, PDP = %s fJ. XOR CMOS tĩnh có PDP lớn nhất (%s fJ) vì 12 transistor và hai bộ đảo nội, nhưng ngõ ra được phục hồi hoàn toàn."
      % (nexttab(), nextfig(), x3["T"], uw(x3["Pavg"]), x3["VOH"], ps(x3["tpLH"]), x2["T"], ps(x2["tp"]), fj(x2["PDP"]), fj(x1["PDP"])))
@@ -152,14 +150,16 @@ for k in ["XOR_CMOS", "XOR_TG", "XOR_PT"]:
 table("Bảng B – So sánh ba kiểu XOR/XNOR (V_OH sau 4/5/6 tầng nối tầng)", ["XOR", "T", "t_p (ps)", "P_avg (µW)", "PDP (fJ)",
       "V_OH qua chân A (V)", "V_OH qua chân B (V)", "Trễ 6 tầng A (ps)"], rB, widths=[2.2, 0.9, 1.6, 1.8, 1.6, 3.2, 3.2, 2], size=9.5)
 figure(FIG + "/xor_compare_bars.png", "So sánh số transistor, độ trễ, công suất và PDP của ba kiểu XOR")
-figure(FIG + "/sim_XOR_CMOS_waveform.png", "Dạng sóng XOR CMOS tĩnh")
-figure(FIG + "/sim_XOR_TG_waveform.png", "Dạng sóng XOR cổng truyền")
-figure(FIG + "/sim_XOR_PT_waveform.png", "Dạng sóng XOR transistor thông – mức cao bị suy giảm")
+figure(shot("viva_cell_XOR_CMOS"), "Dạng sóng XOR CMOS tĩnh (XOR_CMOS) trên ViVA")
+figure(shot("viva_cell_XOR_TG"), "Dạng sóng XOR cổng truyền (XOR_TG) trên ViVA")
+figure(shot("viva_cell_XOR_PT"), "Dạng sóng XOR transistor thông (XOR_PT) trên ViVA – mức cao bị suy giảm")
 para("Khi nối tầng 6 XOR (%s, %s), khác biệt trở nên rõ rệt. Nếu tín hiệu đi qua chân A (đường truyền qua transistor), XOR cổng truyền không có tầng phục hồi nên độ trễ tích luỹ tăng nhanh ở các tầng đầu, còn XOR transistor thông giữ V_OH khoảng %.2f V sau 6 tầng. Nếu tín hiệu đi qua chân B (đưa vào cực cổng của tầng sau), mức cao suy giảm của XOR transistor thông làm tầng kế tiếp dẫn yếu dần: V_OH giảm %.2f → %.2f → %.2f V ở tầng 2–4 và tín hiệu mất hẳn từ tầng 5. Trong khi đó XOR CMOS tĩnh và cổng truyền giữ trọn 1,2 V ở mọi tầng. Điều này xác nhận Giả thuyết 3 và là lý do nhóm chọn XOR CMOS tĩnh cho mọi cây XOR có độ sâu 3–4 tầng trong Encoder/Decoder."
      % (nextfig(), nextfig(2), ch["XOR_PT"]["stage"][5]["VOH"], chB["XOR_PT"]["stage"][1]["VOH"], chB["XOR_PT"]["stage"][2]["VOH"], chB["XOR_PT"]["stage"][3]["VOH"]))
 figure(FIG + "/sim_xor_chain_A.png", "Chuỗi 6 tầng XOR, tín hiệu qua chân A: V_OH và độ trễ tích luỹ")
 figure(FIG + "/sim_xor_chain_B.png", "Chuỗi 6 tầng XOR, tín hiệu qua chân B: XOR transistor thông sụp mức sau 4 tầng")
-figure(FIG + "/sim_xor_chain_B_XOR_PT_waveform.png", "Điện áp ngõ ra từng tầng của chuỗi XOR transistor thông (qua chân B)")
+figure(shot("viva_chainB_XOR_CMOS"), "ViVA: ngõ ra từng tầng chuỗi 6 XOR CMOS tĩnh (qua chân B) – giữ đủ 1,2 V")
+figure(shot("viva_chainB_XOR_TG"), "ViVA: ngõ ra từng tầng chuỗi 6 XOR cổng truyền (qua chân B) – giữ đủ 1,2 V")
+figure(shot("viva_chainB_XOR_PT"), "ViVA: ngõ ra từng tầng chuỗi 6 XOR transistor thông (qua chân B) – mức cao sụp từ 1,2 V xuống mV")
 
 h2("4.2. Kiểm chứng chức năng và độ bao phủ lỗi (Bảng C)")
 h3("4.2.1. Dạng sóng 8 kịch bản và đối chiếu golden model")
@@ -167,8 +167,10 @@ if top:
     para("Mô phỏng Spectre mức transistor của EDAC_TOP với 55 vector của 8 kịch bản cho kết quả khớp %d/%d vector với golden model (so sánh Y[7:0] và ba cờ tại cuối mỗi chu kỳ 5 ns). Chuỗi 40 vector ngẫu nhiên trên cả bốn chế độ cũng khớp %d/%d. %s minh họa dạng sóng của chuỗi vector đường găng."
          % (top["npass"], top["n"], rnd.get("npass", 0), rnd.get("n", 0), nextfig()))
 figure(FIG + "/sim_EDAC_TOP_critical_path.png", "Dạng sóng EDAC_TOP (Spectre, TT) – dữ liệu, mặt nạ lỗi, ngõ ra và cờ")
-if os.path.exists(FIG + "/sim_EDAC_TOP_8scen.png"):
-    figure(FIG + "/sim_EDAC_TOP_8scen.png", "Dạng sóng 8 kịch bản kiểm chứng (55 vector) trên EDAC_TOP")
+figure(shot("viva_sys_EDAC_TOP_vectors"), "ViVA: dạng sóng 8 kịch bản kiểm chứng (55 vector) trên EDAC_TOP")
+figure(shot("viva_sys_EDAC_TOP_random"), "ViVA: dạng sóng EDAC_TOP với 40 vector ngẫu nhiên")
+for _c, _n in [("CFG_BASE", "Baseline"), ("CFG_PARITY", "+Parity"), ("CFG_HAM12", "+Hamming(12,8)"), ("CFG_SECDED", "+SEC-DED(13,8)")]:
+    figure(shot("viva_cfg_" + _c), "ViVA: dạng sóng cấu hình %s (%s), 32 vector" % (_c, _n))
 if top:
     rows = []
     sc = ["S1_BYPASS"] * 6 + ["S2_CODEC"] * 8 + ["S3_SEC_DATA"] * 8 + ["S4_SEC_PARITY"] * 5 + ["S5_DED_2BIT"] * 8 + ["S6_ERR_3BIT"] * 6 + ["S7_RAW_VS_PROT"] * 8 + ["S8_TRANSITIONS"] * 6
