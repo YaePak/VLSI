@@ -2,6 +2,31 @@
 
 **VLSI Design Course Project** implementing a full-custom, transistor-level **Hamming SEC-DED (13,8)** encoder/decoder integrated with a programmable **Error Injection** block and **Mode MUX** in **90 nm CMOS** technology using **Cadence Virtuoso**. The project focuses on functional reliability verification against soft errors and comprehensive **PPA (Power, Performance/Latency, Area)** evaluation.
 
+## Hsiao SEC-DED (13,8) · Logic reference
+
+[Interactive simulator](https://hamming-lab-yaepak.hcmute-8804.chatgpt.site/) · [Parity groups](https://hamming-lab-yaepak.hcmute-8804.chatgpt.site/#nhom-ma) · [Python golden model](Golden_model/hsiao_secded_13_8_golden_model.py) · [Regression tests](Golden_model/test_hsiao.py)
+
+The Hsiao encoder uses 15 two-input XOR gates. The receiver combines incoming parity at the second XOR level, keeping the 20-gate syndrome tree at three levels. The transmitted word is `D7…D0 P4…P0`. Read the syndrome from left to right as `S0…S4`.
+
+Try `10110101` in the simulator. The encoder produces `10110101 11100`. Flip `D2` at `cw[7]` to obtain syndrome `10110`. The decoder restores the original byte.
+
+| Signal | Rule |
+|---|---|
+| SEC | XOR of the five syndrome bits |
+| DED | Nonzero syndrome with even weight |
+| Data correction | Flip a data bit only on an exact match with its column of H |
+
+Beyond two errors, SEC alone cannot establish successful correction. All 286 three-bit masks raise SEC, and 284 produce incorrect output data.
+
+Run from the repository root with Python 3.8+ and the standard library.
+
+```sh
+python3 Golden_model/hsiao_secded_13_8_golden_model.py
+python3 -m unittest discover -s Golden_model -p "test_hsiao.py" -v
+```
+
+**Hardware baseline.** The architecture and Spectre measurements below describe the original extended Hamming circuit. Its [reference model](Golden_model/hamming_secded_13_8_golden_model.py) remains available for the Week 5 vectors and transistor-level verification. The Hsiao results above cover logic only.
+
 ---
 
 ## 📌 1. Architecture Overview & Research Objects
