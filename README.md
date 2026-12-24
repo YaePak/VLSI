@@ -1,6 +1,6 @@
-# Design and PPA Evaluation of a Hamming SEC-DED (13,8) Encoder/Decoder with Error Injection in CMOS Using Cadence Virtuoso
+# Design and PPA Evaluation of a Hamming SEC-DED (13,8) (Hsiao) Encoder/Decoder in ECC RAM in CMOS Using Cadence Virtuoso
 
-**VLSI Design Course Project** implementing a full-custom, transistor-level **Hamming SEC-DED (13,8)** encoder/decoder integrated with a programmable **Error Injection** block and **Mode MUX** in **90 nm CMOS** technology using **Cadence Virtuoso**. The project focuses on functional reliability verification against soft errors and comprehensive **PPA (Power, Performance/Latency, Area)** evaluation.
+This project studies the logic that protects an 8-bit word in ECC RAM. On a write, the encoder adds five parity bits. On a read, the decoder checks all 13 bits, corrects a single data error and flags double errors. The design scope covers the codec and its verification circuitry.
 
 ## Hsiao SEC-DED (13,8) · Logic reference
 
@@ -25,9 +25,31 @@ python3 Golden_model/hsiao_secded_13_8_golden_model.py
 python3 -m unittest discover -s Golden_model -p "test_hsiao.py" -v
 ```
 
-**Hardware baseline.** The architecture and Spectre measurements below describe the original extended Hamming circuit. Its [reference model](Golden_model/hamming_secded_13_8_golden_model.py) remains available for the Week 5 vectors and transistor-level verification. The Hsiao results above cover logic only.
+## Power, performance and area
 
----
+The current Hsiao model verifies logic. The [Spectre results](Spectre_Simulation/results/) and [report](Report/) describe the earlier extended Hamming circuit in 90 nm CMOS. Measuring Hsiao power, delay and area requires a separate circuit evaluation.
+
+## Repository guide
+
+| Directory | Contents |
+|---|---|
+| [Datasheet](Datasheet/) | Shift register application note |
+| [Figures](Figures/) | Schematics, waveforms and comparison plots |
+| [Golden_model](Golden_model/) | Hsiao reference implementation and tests |
+| [Progress](Progress/) | Project dashboard |
+| [Reference_materials](Reference_materials/) | CMOS and coding literature |
+| [Report](Report/) | Original circuit report in Word and PDF |
+| [Schematic_Virtuoso](Schematic_Virtuoso/) | Virtuoso cells and testbenches |
+| [Scripts](Scripts/) | Circuit generation, verification and analysis |
+| [Spectre_Simulation](Spectre_Simulation/) | Spectre netlists, results and logs |
+| [Virtuoso_SKILL](Virtuoso_SKILL/) | Virtuoso automation scripts |
+
+## Extended Hamming baseline
+
+The following notes preserve the original project plan and measured results. For historical verification, see the [script instructions](Scripts/). Review the [VM disk export warning](Spectre_Simulation/netlists/) before running the original simulation scripts.
+
+<details>
+<summary>Original architecture, methodology, references and Spectre measurements</summary>
 
 ## 📌 1. Architecture Overview & Research Objects
 
@@ -150,7 +172,7 @@ Local PDF copies of the textbooks and papers are stored in [`Reference_materials
 
 ## ✅ 5. Implementation Status & Results (Spectre, gpdk090, TT 27 °C 1.2 V unless noted)
 
-All blocks were implemented at transistor level (library `EDAC_HAMMING`, 1268 transistors for `EDAC_TOP`) and simulated with Spectre 12.1 in the Cadence VM. Everything is generated from one design database (`Scripts/design.py`) so the netlists, the Virtuoso schematics and the logic model cannot diverge.
+All blocks were implemented at transistor level (library `EDAC_HAMMING`, 1268 transistors for `EDAC_TOP`) and simulated with Spectre 12.1 in the Cadence VM. Everything is generated from one design database (`Scripts/design.py`) for the original netlists, Virtuoso schematics and logic model.
 
 ### Functional verification
 
@@ -197,18 +219,4 @@ All blocks were implemented at transistor level (library `EDAC_HAMMING`, 1268 tr
 
 Critical-path delay μ = 729.4 ps, σ = 10.00 ps; power μ = 369.57 µW, σ = 4.543 µW; 50/50 runs functionally correct.
 
-### Repository layout (added)
-
-| Folder | Content |
-|---|---|
-| `Report/` | Final report (.docx / .pdf) |
-| `Figures/Cadence/` | Virtuoso screenshots, file name = circuit name (`sch_<CELL>.png`) |
-| `Figures/Simulation/` | Waveforms and charts plotted from Spectre PSF data |
-| `Spectre_Simulation/` | All generated testbenches + VM run script |
-| `Results/` | `results.json`, logs, verification log |
-| `Scripts/` | design database, verification, testbench/SKILL generators, analysis, report builder |
-| `Virtuoso_SKILL/` | `gen_edac.il` builds library `EDAC_HAMMING` (schematic + symbol of every cell/block) |
-| `Progress/` | Updated progress dashboard |
-
-> Note: `Golden_model/hamming_secded_13_8_golden_model.py` had a misplaced line (moved to the top of the file) that broke execution; it is fixed in this commit.
-
+</details>

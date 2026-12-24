@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """Verification of the transistor-level design database against the team's Python golden model."""
-import sys, itertools, random, csv, importlib.util
-sys.path.insert(0, "/home/claude/work/edac")
+import sys, itertools, random
 import design as Dz
+import baseline_inputs
 
-spec = importlib.util.spec_from_file_location("gm", "/home/claude/vlsi/Golden_model/hamming_secded_13_8_golden_model.py")
-gm = importlib.util.module_from_spec(spec); sys.modules["gm"] = gm; spec.loader.exec_module(gm)
+gm = baseline_inputs.model()
 log = []
 
 
@@ -95,7 +94,7 @@ def gold(mode, data, err):
     return g.data_out, g.sec_flag, g.ded_flag, g.err_flag
 
 
-rows = list(csv.DictReader(open("/home/claude/vlsi/Golden_model/w5_test_vectors_8_scenarios.csv")))
+rows = baseline_inputs.vectors()
 bad = 0
 for row in rows:
     m = int(row["mode_bin"], 2); d = int(row["data_in_hex"], 16); e = int(row["err_mask_13b"], 2)
@@ -142,4 +141,4 @@ P("RAW vs PROTECTED (1-bit data errors, %d cases): RAW ok=%d PROT ok=%d" % (n, r
 for b in ["INV", "NAND2", "NOR2", "MUX2", "XOR_CMOS", "XOR_TG", "XOR_PT", "HAM_ENC", "ERR_INJ", "SYN_GEN", "ERR_LOC",
           "BIT_COR", "FLAG_LOG", "HAM_DEC", "MODE_MUX", "EDAC_TOP", "CFG_BASE", "CFG_PARITY", "CFG_HAM12", "CFG_SECDED"]:
     P("TCOUNT %-10s %5d" % (b, Dz.tcount(b)))
-open("/home/claude/work/edac/verify_log.txt", "w").write("\n".join(log) + "\n")
+open("verify_log.txt", "w").write("\n".join(log) + "\n")

@@ -4,6 +4,7 @@ import os, sys, json, glob, re, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from psf import read_psfascii, crossings
 import design as Dz
+import baseline_inputs
 
 R = sys.argv[1] if len(sys.argv) > 1 else "/home/claude/work/res/out"
 VDD = 1.2
@@ -107,9 +108,7 @@ def system(tag, jsonname, outs, check=True):
     d = read_psfascii(f); t = d["time"]
     meta = json.load(open(os.path.join(R, jsonname)))
     vec, T, dly = meta["vec"], meta["T"], meta["delay"]
-    import importlib.util
-    spec = importlib.util.spec_from_file_location("gm", "/home/claude/vlsi/Golden_model/hamming_secded_13_8_golden_model.py")
-    gm = importlib.util.module_from_spec(spec); sys.modules["gm"] = gm; spec.loader.exec_module(gm)
+    gm = baseline_inputs.model()
     ynames = ["Y_%d" % i for i in range(8)]
     innames = [k for k in d if re.match(r"^(D|ERR|M)_\d+$", k)]
     rows = []; npass = 0

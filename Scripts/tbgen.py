@@ -3,6 +3,7 @@
 import os, sys, csv, random, re, shutil, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import design as Dz
+import baseline_inputs
 
 MODEL = "/home/buet/cadence/gpdk090_v4.6/models/spectre/gpdk090.scs"
 VDD = 1.2
@@ -101,7 +102,7 @@ for c in ["XOR_CMOS", "XOR_TG", "XOR_PT"]:
     emit("chainB_%s.scs" % c, txt)
 
 # ============================================================ TB3: system functional, 55 team vectors
-rows = list(csv.DictReader(open("/home/claude/vlsi/Golden_model/w5_test_vectors_8_scenarios.csv")))
+rows = baseline_inputs.vectors()
 vec = [(int(r["mode_bin"], 2), int(r["data_in_hex"], 16), int(r["err_mask_13b"], 2)) for r in rows]
 TS = 5e-9
 
@@ -163,9 +164,7 @@ files["blk.json"] = json.dumps(dict(vec=blk_vec, T=4e-9, delay=0.2e-9))
 
 
 # ============================================================ TB5: blocks alone (power / delay breakdown)
-import importlib.util
-_spec = importlib.util.spec_from_file_location("gm", "/home/claude/vlsi/Golden_model/hamming_secded_13_8_golden_model.py")
-gm = importlib.util.module_from_spec(_spec); sys.modules["gm"] = gm; _spec.loader.exec_module(gm)
+gm = baseline_inputs.model()
 
 
 def tb_pins(top, pv, T, outs):
